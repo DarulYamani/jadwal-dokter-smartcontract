@@ -1,0 +1,186 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "daftarJadwal",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "namaDokter",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "hari",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "jam",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "index",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "_nama",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_hari",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_jam",
+						"type": "string"
+					}
+				],
+				"name": "editJadwal",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "index",
+						"type": "uint256"
+					}
+				],
+				"name": "hapusJadwal",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "jumlahJadwal",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "index",
+						"type": "uint256"
+					}
+				],
+				"name": "lihatJadwal",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_nama",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_hari",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_jam",
+						"type": "string"
+					}
+				],
+				"name": "tambahJadwal",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"Jadwaldokter.sol": "JadwalDokter"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"Jadwaldokter.sol": {
+			"keccak256": "0x77571c0df56d28b9eb3319cd74a433de76ba7c6a2068e88c49c0521e73360746",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://2c24ef511a098d3f0ad381eea5902da7504222c3c499f1e9a4c3eb5bfb357e8a",
+				"dweb:/ipfs/QmTFtMMhHcyeDuaRFk3sMbSyyfoNDovRqySahuHbemj7qF"
+			]
+		}
+	},
+	"version": 1
+}
